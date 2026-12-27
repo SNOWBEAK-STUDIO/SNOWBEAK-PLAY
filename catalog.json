@@ -1,0 +1,12 @@
+{
+    "launcher":  {
+                     "version":  "1.0.0",
+                     "published":  "2026-12-27T08:54:15Z",
+                     "size":  363008,
+                     "sha256":  "069c80ed98084030059a820c3c27894998f8fc71275347891363d20bd8073c28",
+                     "url":  "https://github.com/SNOWBEAK-STUDIO/SNOWBEAK-PLAY/releases/download/play-v1.0.0/SNOWBEAK-PLAY.exe"
+                 },
+    "builds":  [
+
+               ]
+}

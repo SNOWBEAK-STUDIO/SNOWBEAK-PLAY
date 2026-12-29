@@ -1,6 +1,6 @@
 # SNOWBEAK PLAY
 
-Программа для бета-теста игры **NEWYEAR FRIENDS** от SNOWBEAK.STUDIO: скачать, обновить, играть.
+Программа для бета-теста игры **Nobody Said How Big** от SNOWBEAK.STUDIO: скачать, обновить, играть.
 
 ## Как начать
 

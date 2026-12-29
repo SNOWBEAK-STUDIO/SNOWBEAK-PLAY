@@ -1,10 +1,10 @@
 {
     "launcher":  {
-                     "version":  "1.0.0",
-                     "published":  "2026-12-27T08:54:15Z",
-                     "size":  363008,
-                     "sha256":  "069c80ed98084030059a820c3c27894998f8fc71275347891363d20bd8073c28",
-                     "url":  "https://github.com/SNOWBEAK-STUDIO/SNOWBEAK-PLAY/releases/download/play-v1.0.0/SNOWBEAK-PLAY.exe"
+                     "version":  "1.0.1",
+                     "published":  "2026-12-29T10:52:24Z",
+                     "size":  334336,
+                     "sha256":  "5954a31645c0a69aa9344481bc3e7f969578595fcd72cbcc901fe175855e9900",
+                     "url":  "https://github.com/SNOWBEAK-STUDIO/SNOWBEAK-PLAY/releases/download/play-v1.0.1/SNOWBEAK-PLAY.exe"
                  },
     "builds":  [
                    {
